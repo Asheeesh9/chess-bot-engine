@@ -22,8 +22,9 @@ Material (W/B): 0 / 0
 ------------------------------------------
 Position: rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
 ------------------------------------------
-perft(1) = 20 | Time: 0.000011s | NPS: 1819505
-perft(2) = 400 | Time: 0.000085s | NPS: 4696875
-perft(3) = 8862 | Time: 0.001747s | NPS: 5073207
-perft(4) = 196383 | Time: 0.023928s | NPS: 8207108
+perft(1) = 20 | Time: 0.000010s | NPS: 1984126
+perft(2) = 400 | Time: 0.000051s | NPS: 7768800
+perft(3) = 8902 | Time: 0.001080s | NPS: 8244890
+perft(4) = 197281 | Time: 0.024033s | NPS: 8208698
+perft(5) = 4865609 | Time: 0.568765s | NPS: 8554697
 
